@@ -1,34 +1,68 @@
-📖 Documentación Técnica y Backlog - Proyecto UNITIK
-Bienvenido a la Wiki oficial del proyecto UNITIK - Sistema Integrador OSS/BSS para ISP Regional. Esta sección documenta la arquitectura del sistema (mediante el modelo C4 y UML) y el backlog de Historias de Usuario que guían el desarrollo de los módulos de software.
+-Requerimientos
 
-🏗️ 1. Arquitectura del Sistema
-1.1 Diagrama de Contexto (Nivel 0)
-Este diagrama ilustra cómo el sistema central de UNITIK interactúa con los usuarios (clientes, administradores, técnicos, cajeros) y los sistemas externos (MikroTik, pasarelas de notificaciones).
+# Requerimientos Funcionales
 
-<img width="153" height="150" alt="Modulo de Clientes Control-2026-10-31-163328" src="https://github.com/user-attachments/assets/11bc7378-114c-4de7-86f0-5fa5ea46df51" />
+A continuación se listan los requerimientos Funcionales del Proyecto UNITIK (Sistema Integrador OSS/BSS).
 
-1.2 Diagrama de Clases - Modelo de Dominio (Base de Datos)
-Representa las entidades persistentes en PostgreSQL mapeadas a través de Prisma ORM, con sus respectivos enumeradores, atributos encapsulados y multiplicidades.
+| Identificador de Historia | Nombre de la historia |
+|---------------------------|-----------------------|
+| [HU001](wiki/HU001-Autenticacion-Segura) | Autenticación Segura Multi-rol (Login) |
+| [HU002](wiki/HU002-Cierre-de-Sesion) | Cierre de Sesión y Control de Inactividad (Logout) |
+| [HU003](wiki/HU003-Gestion-Planes) | Gestión de Planes de Servicio y Tarifas |
+| [HU004](wiki/HU004-Configuracion-Mora) | Configuración de Políticas de Corte y Mora |
+| [HU005](wiki/HU005-Dashboard-Facturacion) | Dashboard y Facturación Electrónica (Unitik-Cob) |
+| [HU006](wiki/HU006-Portal-Cliente) | Portal Web de Autogestión del Cliente |
+| [HU007](wiki/HU007-Reporte-Pagos) | Reporte de Pagos Digitales (Nequi/Transferencia) |
+| [HU008](wiki/HU008-Sistema-Notificaciones) | Sistema Omnicanal de Notificaciones |
+| [HU009](wiki/HU009-Integracion-RouterBoard) | Integración con RouterBoard (Reconexión Automática) |
+| [HU010](wiki/HU010-Registro-Instalaciones) | Registro de Instalaciones y Novedades de Red |
+| [HU011](wiki/HU011-Recepcion-Pagos) | Recepción y Legalización de Pagos Físicos |
 
+## Requerimientos No Funcionales
 
-1.3 Diagrama de Clases - Arquitectura Lógica (API NestJS)
-Muestra las dependencias inyectadas entre Controladores (exposición de la API REST) y Servicios (Lógica de negocio).
+A continuación se encuentran los requerimientos no funcionales que requiere el sistema:
 
-1.4 Diagrama de Despliegue (Infraestructura y Contenedores)
-Esquema de distribución del software sobre los contenedores Docker y su integración con los equipos físicos en Cumbitara.
+1. **Seguridad:** La comunicación entre cliente y servidor debe estar cifrada usando HTTPS. Las contraseñas deben estar encriptadas con bcrypt y las sesiones manejadas mediante JWT.
+2. **Usabilidad:** La interfaz (React) debe ser intuitiva y responsiva, permitiendo al cliente reportar pagos y ver sus facturas desde dispositivos móviles de forma ágil.
+3. **Rendimiento:** Las consultas al servidor y la carga del portal web deben reflejarse con un retardo máximo de 3 segundos, considerando las intermitencias de conexión en zonas rurales.
+4. **Escalabilidad:** El sistema debe soportar el crecimiento de la base de clientes del ISP simultáneamente, utilizando Node.js y procesamiento en segundo plano con Redis/BullMQ sin degradar el rendimiento.
+5. **Disponibilidad:** La validación de pagos y la comunicación automática con el RouterBoard deben garantizarse en tiempo real para no retrasar las reconexiones de los usuarios.
+6. **Mantenibilidad:** Las actualizaciones del sistema no deben impactar el enrutamiento de red local ni cortar el servicio de internet en curso de los usuarios activos.
+7. **Compatibilidad:** El sistema debe integrarse nativamente mediante API/Scripts (node-routeros) con los equipos MikroTik RouterOS de la infraestructura del ISP.
+8. **Accesibilidad:** El sistema debe cumplir con estándares básicos de accesibilidad para asegurar que todo tipo de usuarios en el municipio de Cumbitara puedan utilizar el portal de autogestión.
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h2 data-path-to-node="21" class="" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;">📋 2. Backlog del Proyecto - Historias de Usuario</h2><p data-path-to-node="22" style="--animation-duration: 469ms; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><span class="" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;">A continuación se detallan los requerimientos funcionales estructurados por módulos bajo la metodología ágil.</span></p><h3 data-path-to-node="23" class="" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;">🔐 Módulo de Seguridad y Autenticación</h3>
-Atributo | HU-01: Autenticación Segura Multi-rol (Login)
--- | --
-Actor (Rol) | Usuario (Admin, Cliente, Técnico, Cajero)
-Descripción | Como Usuario, quiero iniciar sesión en el sistema con mis credenciales (cédula/correo y contraseña), para acceder de forma segura a mi entorno y funcionalidades correspondientes.
-Criterios de Aceptación | 1. El sistema debe validar las credenciales comparando contraseñas encriptadas (bcrypt).2. Debe generar un token JWT seguro.3. Debe aplicar Control de Acceso Basado en Roles (RBAC), redirigiendo según perfil.4. Bloqueo temporal tras 5 intentos fallidos.
-Reglas de Negocio | Credenciales por defecto para clientes nuevos: su cédula. El sistema debe obligar a cambiar la contraseña en el primer inicio de sesión.
-Prioridad | 🔴 Crítica
-Wireframe | (Insertar enlace/imagen de mockups aquí)
+### Vistas del Proyecto
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+# User Story Mapping
+[UserStoryMapping](Enlace_a_tu_Drive_o_Imagen)
+En el anterior User Story se evidencian las historias seleccionadas para realizar el core del backend, que serían: Gestión de Planes, Configuración de Mora, Facturación, Reconexión automática con RouterBoard, y Recepción de Pagos físicos y digitales.
+
+# Vista de Contexto
+[Diagrama de Contexto](Enlace_a_tu_Diagrama_Contexto)
+En el anterior diagrama se evidencia la usabilidad que le dan los actores (Cliente, Administrador, Técnico, Cajero) y cómo interactúan con el Sistema Integrador UNITIK, así como la conexión externa con la Infraestructura MikroTik.
+
+# Vista Funcional
+[Diagrama de Componentes](Enlace_a_tu_Diagrama_Componentes)
+En el anterior diagrama se valida:
+- **Frontend Web (React):** El usuario usa la plataforma SPA para interactuar (Portal y Dashboard).
+- **Backend API (NestJS):** Recibe las peticiones, aplica reglas de negocio y hace el trabajo pesado.
+- **Base de Datos:** Guarda todo (clientes, facturas, planes).
+- **Módulo de Red:** Se encarga de la comunicación directa con el MikroTik.
+- **Módulo de Colas (Redis):** Gestiona los trabajos asíncronos y notificaciones masivas.
+
+# Vista Lógica
+[Diagrama de Clases](Enlace_a_tu_Diagrama_Clases)
+Explicación de cada clase principal:
+- **ClienteModelo:** Representa al suscriptor del ISP, con sus datos de contacto y dirección.
+- **PlanInternet:** Contiene las características del servicio (Megas, precio mensual, tipo de conexión).
+- **ServicioContratado:** Relaciona al cliente con el plan y el equipo físico asignado (IP/MAC).
+- **FacturaModelo y PagoModelo:** Entidades encargadas de gestionar la cartera, fechas de vencimiento y métodos de pago.
+- **EquipoMikroTik:** Representa la infraestructura de red física a la que se conecta el sistema.
+
+# Vista de Desarrollo
+[Diagrama de Desarrollo](Enlace_a_tu_Diagrama_Desarrollo)
+Se agrega el diagrama de desarrollo donde se evidencia la inyección de dependencias en NestJS, mostrando cómo los Controllers se comunican bidireccionalmente con los Services (ej. `FacturacionService`, `MikroTikService`).
+
+# Vista de Despliegue
+[Diagrama de Despliegue](Enlace_a_tu_Diagrama_Despliegue)
+Se agrega el diagrama de despliegue donde se evidencia que el sistema está contenerizado con Docker (Nginx, Node, Redis) y se especifica que la base principal de datos es **PostgreSQL**.
