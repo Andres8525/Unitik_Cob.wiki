@@ -8,7 +8,7 @@ A continuación se listan los requerimientos Funcionales del Proyecto UNITIK (Si
 |---------------------------|-----------------------|
 | [HU001](https://github.com/Andres8525/Unitik_Cob/wiki/HU001-Autenticaci%C3%B3n-Segura-Multi%E2%80%90rol-(Login)) | Autenticación Segura Multi-rol (Login) |
 | [HU002](https://github.com/Andres8525/Unitik_Cob/wiki/HU002-Cierre-de-Sesi%C3%B3n-y-Control-de-Inactividad-(Logout)) | Cierre de Sesión y Control de Inactividad (Logout) |
-| [HU003](wiki/HU003-Gestion-Planes) | Gestión de Planes de Servicio y Tarifas |
+| [HU003](https://github.com/Andres8525/Unitik_Cob/wiki/HU003-Gesti%C3%B3n-de-Planes-de-Servicio-y-Tarifas) | Gestión de Planes de Servicio y Tarifas |
 | [HU004](wiki/HU004-Configuracion-Mora) | Configuración de Políticas de Corte y Mora |
 | [HU005](wiki/HU005-Dashboard-Facturacion) | Dashboard y Facturación Electrónica (Unitik-Cob) |
 | [HU006](wiki/HU006-Portal-Cliente) | Portal Web de Autogestión del Cliente |
