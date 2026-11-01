@@ -8,3 +8,5 @@
 4. Debe bloquear temporalmente la cuenta tras 5 intentos fallidos de inicio de sesión.
 
 *Reglas de Negocio:* Para los clientes nuevos, las credenciales por defecto serán su número de identificación, pero el sistema debe obligar a cambiar la contraseña en el primer inicio de sesión.
+
+- Wireframe [HU001](#)
