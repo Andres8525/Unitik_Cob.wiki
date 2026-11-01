@@ -10,7 +10,7 @@ A continuación se listan los requerimientos Funcionales del Proyecto UNITIK (Si
 | [HU002](https://github.com/Andres8525/Unitik_Cob/wiki/HU002-Cierre-de-Sesi%C3%B3n-y-Control-de-Inactividad-(Logout)) | Cierre de Sesión y Control de Inactividad (Logout) |
 | [HU003](https://github.com/Andres8525/Unitik_Cob/wiki/HU003-Gesti%C3%B3n-de-Planes-de-Servicio-y-Tarifas) | Gestión de Planes de Servicio y Tarifas |
 | [HU004](https://github.com/Andres8525/Unitik_Cob/wiki/HU004-Configuraci%C3%B3n-de-Pol%C3%ADticas-de-Corte-y-Mora) | Configuración de Políticas de Corte y Mora |
-| [HU005](wiki/HU005-Dashboard-Facturacion) | Dashboard y Facturación Electrónica (Unitik-Cob) |
+| [HU005](https://github.com/Andres8525/Unitik_Cob/wiki/HU005-Dashboard-y-Facturaci%C3%B3n-Electr%C3%B3nica-(Unitik%E2%80%90Cob)) | Dashboard y Facturación Electrónica (Unitik-Cob) |
 | [HU006](wiki/HU006-Portal-Cliente) | Portal Web de Autogestión del Cliente |
 | [HU007](wiki/HU007-Reporte-Pagos) | Reporte de Pagos Digitales (Nequi/Transferencia) |
 | [HU008](wiki/HU008-Sistema-Notificaciones) | Sistema Omnicanal de Notificaciones |
