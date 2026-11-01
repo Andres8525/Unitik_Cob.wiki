@@ -33,10 +33,6 @@ A continuación se encuentran los requerimientos no funcionales que requiere el 
 
 ### Vistas del Proyecto
 
-# User Story Mapping
-[UserStoryMapping](Enlace_a_tu_Drive_o_Imagen)
-En el anterior User Story se evidencian las historias seleccionadas para realizar el core del backend, que serían: Gestión de Planes, Configuración de Mora, Facturación, Reconexión automática con RouterBoard, y Recepción de Pagos físicos y digitales.
-
 # Vista de Contexto
 [Diagrama de Contexto](Enlace_a_tu_Diagrama_Contexto)
 En el anterior diagrama se evidencia la usabilidad que le dan los actores (Cliente, Administrador, Técnico, Cajero) y cómo interactúan con el Sistema Integrador UNITIK, así como la conexión externa con la Infraestructura MikroTik.
@@ -59,9 +55,6 @@ Explicación de cada clase principal:
 - **FacturaModelo y PagoModelo:** Entidades encargadas de gestionar la cartera, fechas de vencimiento y métodos de pago.
 - **EquipoMikroTik:** Representa la infraestructura de red física a la que se conecta el sistema.
 
-# Vista de Desarrollo
-[Diagrama de Desarrollo](Enlace_a_tu_Diagrama_Desarrollo)
-Se agrega el diagrama de desarrollo donde se evidencia la inyección de dependencias en NestJS, mostrando cómo los Controllers se comunican bidireccionalmente con los Services (ej. `FacturacionService`, `MikroTikService`).
 
 # Vista de Despliegue
 [Diagrama de Despliegue](Enlace_a_tu_Diagrama_Despliegue)
