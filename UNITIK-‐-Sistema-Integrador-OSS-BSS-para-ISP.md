@@ -14,7 +14,7 @@ A continuación se listan los requerimientos Funcionales del Proyecto UNITIK (Si
 | [HU006](https://github.com/Andres8525/Unitik_Cob/wiki/HU006-Portal-Web-de-Autogesti%C3%B3n-del-Cliente) | Portal Web de Autogestión del Cliente |
 | [HU007](https://github.com/Andres8525/Unitik_Cob/wiki/HU007-Reporte-de-Pagos-Digitales-(Nequi-Transferencia)) | Reporte de Pagos Digitales (Nequi/Transferencia) |
 | [HU008](https://github.com/Andres8525/Unitik_Cob/wiki/HU008-Sistema-Omnicanal-de-Notificaciones) | Sistema Omnicanal de Notificaciones |
-| [HU009](wiki/HU009-Integracion-RouterBoard) | Integración con RouterBoard (Reconexión Automática) |
+| [HU009](https://github.com/Andres8525/Unitik_Cob/wiki/HU009-Integraci%C3%B3n-con-RouterBoard-(Reconexi%C3%B3n-Autom%C3%A1tica)) | Integración con RouterBoard (Reconexión Automática) |
 | [HU010](wiki/HU010-Registro-Instalaciones) | Registro de Instalaciones y Novedades de Red |
 | [HU011](wiki/HU011-Recepcion-Pagos) | Recepción y Legalización de Pagos Físicos |
 
