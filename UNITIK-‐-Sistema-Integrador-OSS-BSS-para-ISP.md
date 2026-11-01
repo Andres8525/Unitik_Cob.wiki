@@ -1,1 +1,61 @@
-.
+-Requerimientos
+
+# Requerimientos Funcionales
+
+A continuación se listan los requerimientos Funcionales del Proyecto UNITIK (Sistema Integrador OSS/BSS).
+
+| Identificador de Historia | Nombre de la historia |
+|---------------------------|-----------------------|
+| [HU001](wiki/HU001-Autenticacion-Segura) | Autenticación Segura Multi-rol (Login) |
+| [HU002](wiki/HU002-Cierre-de-Sesion) | Cierre de Sesión y Control de Inactividad (Logout) |
+| [HU003](wiki/HU003-Gestion-Planes) | Gestión de Planes de Servicio y Tarifas |
+| [HU004](wiki/HU004-Configuracion-Mora) | Configuración de Políticas de Corte y Mora |
+| [HU005](wiki/HU005-Dashboard-Facturacion) | Dashboard y Facturación Electrónica (Unitik-Cob) |
+| [HU006](wiki/HU006-Portal-Cliente) | Portal Web de Autogestión del Cliente |
+| [HU007](wiki/HU007-Reporte-Pagos) | Reporte de Pagos Digitales (Nequi/Transferencia) |
+| [HU008](wiki/HU008-Sistema-Notificaciones) | Sistema Omnicanal de Notificaciones |
+| [HU009](wiki/HU009-Integracion-RouterBoard) | Integración con RouterBoard (Reconexión Automática) |
+| [HU010](wiki/HU010-Registro-Instalaciones) | Registro de Instalaciones y Novedades de Red |
+| [HU011](wiki/HU011-Recepcion-Pagos) | Recepción y Legalización de Pagos Físicos |
+
+## Requerimientos No Funcionales
+
+A continuación se encuentran los requerimientos no funcionales que requiere el sistema:
+
+1. **Seguridad:** La comunicación entre cliente y servidor debe estar cifrada usando HTTPS. Las contraseñas deben estar encriptadas con bcrypt y las sesiones manejadas mediante JWT.
+2. **Usabilidad:** La interfaz (React) debe ser intuitiva y responsiva, permitiendo al cliente reportar pagos y ver sus facturas desde dispositivos móviles de forma ágil.
+3. **Rendimiento:** Las consultas al servidor y la carga del portal web deben reflejarse con un retardo máximo de 3 segundos, considerando las intermitencias de conexión en zonas rurales.
+4. **Escalabilidad:** El sistema debe soportar el crecimiento de la base de clientes del ISP simultáneamente, utilizando Node.js y procesamiento en segundo plano con Redis/BullMQ sin degradar el rendimiento.
+5. **Disponibilidad:** La validación de pagos y la comunicación automática con el RouterBoard deben garantizarse en tiempo real para no retrasar las reconexiones de los usuarios.
+6. **Mantenibilidad:** Las actualizaciones del sistema no deben impactar el enrutamiento de red local ni cortar el servicio de internet en curso de los usuarios activos.
+7. **Compatibilidad:** El sistema debe integrarse nativamente mediante API/Scripts (node-routeros) con los equipos MikroTik RouterOS de la infraestructura del ISP.
+8. **Accesibilidad:** El sistema debe cumplir con estándares básicos de accesibilidad para asegurar que todo tipo de usuarios en el municipio de Cumbitara puedan utilizar el portal de autogestión.
+
+### Vistas del Proyecto
+
+# Vista de Contexto
+[Diagrama de Contexto](Enlace_a_tu_Diagrama_Contexto)
+En el anterior diagrama se evidencia la usabilidad que le dan los actores (Cliente, Administrador, Técnico, Cajero) y cómo interactúan con el Sistema Integrador UNITIK, así como la conexión externa con la Infraestructura MikroTik.
+
+# Vista Funcional
+[Diagrama de Componentes](Enlace_a_tu_Diagrama_Componentes)
+En el anterior diagrama se valida:
+- **Frontend Web (React):** El usuario usa la plataforma SPA para interactuar (Portal y Dashboard).
+- **Backend API (NestJS):** Recibe las peticiones, aplica reglas de negocio y hace el trabajo pesado.
+- **Base de Datos:** Guarda todo (clientes, facturas, planes).
+- **Módulo de Red:** Se encarga de la comunicación directa con el MikroTik.
+- **Módulo de Colas (Redis):** Gestiona los trabajos asíncronos y notificaciones masivas.
+
+# Vista Lógica
+[Diagrama de Clases](Enlace_a_tu_Diagrama_Clases)
+Explicación de cada clase principal:
+- **ClienteModelo:** Representa al suscriptor del ISP, con sus datos de contacto y dirección.
+- **PlanInternet:** Contiene las características del servicio (Megas, precio mensual, tipo de conexión).
+- **ServicioContratado:** Relaciona al cliente con el plan y el equipo físico asignado (IP/MAC).
+- **FacturaModelo y PagoModelo:** Entidades encargadas de gestionar la cartera, fechas de vencimiento y métodos de pago.
+- **EquipoMikroTik:** Representa la infraestructura de red física a la que se conecta el sistema.
+
+
+# Vista de Despliegue
+[Diagrama de Despliegue](Enlace_a_tu_Diagrama_Despliegue)
+Se agrega el diagrama de despliegue donde se evidencia que el sistema está contenerizado con Docker (Nginx, Node, Redis) y se especifica que la base principal de datos es **PostgreSQL**.
