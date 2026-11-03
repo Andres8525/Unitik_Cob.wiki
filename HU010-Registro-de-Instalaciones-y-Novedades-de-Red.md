@@ -8,4 +8,5 @@
 
 *Reglas de Negocio:* Ningún cliente puede ser activado comercialmente en el sistema si el técnico no ha completado el registro de su equipo (MAC/IP).
 
-- Wireframe [HU010](#)
+### Wireframe
+![Wireframe HU010](https://github.com/Andres8525/Unitik_Cob/blob/main/assets/HU-10.png)
