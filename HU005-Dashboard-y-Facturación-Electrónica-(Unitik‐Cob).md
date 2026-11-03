@@ -8,4 +8,5 @@
 
 *Reglas de Negocio:* Solo el rol 'Administrador' tiene permisos para anular una factura electrónica ya emitida.
 
-- Wireframe [HU005](#)
+### Wireframe
+![Wireframe HU005](https://github.com/Andres8525/Unitik_Cob/blob/main/assets/HU-05.png)
