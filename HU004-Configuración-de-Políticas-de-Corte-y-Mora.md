@@ -8,4 +8,5 @@
 
 *Reglas de Negocio:* Toda modificación en los porcentajes de mora debe registrarse en la bitácora de auditoría (quién y cuándo hizo el cambio).
 
-- Wireframe [HU004](#)
+### Wireframe
+![Wireframe HU004](https://github.com/Andres8525/Unitik_Cob/blob/main/assets/HU-04.png)
