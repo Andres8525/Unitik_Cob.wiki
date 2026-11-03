@@ -8,4 +8,5 @@
 
 *Reglas de Negocio:* Esta es la funcionalidad crítica que alinea la operación técnica con la gestión administrativa (Gobernanza de TI).
 
-- Wireframe [HU009](#)
+### Wireframe
+![Wireframe HU009](https://github.com/Andres8525/Unitik_Cob/blob/main/assets/HU-09.png)
