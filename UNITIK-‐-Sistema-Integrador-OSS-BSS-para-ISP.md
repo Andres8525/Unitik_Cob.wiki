@@ -34,11 +34,11 @@ A continuación se encuentran los requerimientos no funcionales que requiere el 
 ### Vistas del Proyecto
 
 # Vista de Contexto
-[Diagrama de Contexto](Enlace_a_tu_Diagrama_Contexto)
+[Diagrama de Contexto](https://github.com/Andres8525/Unitik_Cob/blob/main/assets/Diagrama_Contexto.jpeg)
 En el anterior diagrama se evidencia la usabilidad que le dan los actores (Cliente, Administrador, Técnico, Cajero) y cómo interactúan con el Sistema Integrador UNITIK, así como la conexión externa con la Infraestructura MikroTik.
 
 # Vista Funcional
-[Diagrama de Componentes](Enlace_a_tu_Diagrama_Componentes)
+[Diagrama de Componentes](https://github.com/Andres8525/Unitik_Cob/blob/main/assets/Diagrama_Componentes.jpeg)
 En el anterior diagrama se valida:
 - **Frontend Web (React):** El usuario usa la plataforma SPA para interactuar (Portal y Dashboard).
 - **Backend API (NestJS):** Recibe las peticiones, aplica reglas de negocio y hace el trabajo pesado.
