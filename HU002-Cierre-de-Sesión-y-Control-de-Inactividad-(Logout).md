@@ -8,4 +8,5 @@
 
 *Reglas de Negocio:* Una vez cerrada la sesión, el usuario no debe poder retroceder (back en el navegador) a una vista protegida sin volver a autenticarse.
 
-- Wireframe [HU002](#)
+### Wireframe
+![Wireframe HU002](https://github.com/Andres8525/Unitik_Cob/blob/main/assets/HU-02.png)
