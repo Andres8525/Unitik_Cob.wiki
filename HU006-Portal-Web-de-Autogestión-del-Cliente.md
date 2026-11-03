@@ -8,4 +8,5 @@
 
 *Reglas de Negocio:* El portal debe estar optimizado para dispositivos móviles y cargar en menos de 3 segundos (considerando la intermitencia en zona rural).
 
-- Wireframe [HU006](#)
+### Wireframe
+![Wireframe HU006](https://github.com/Andres8525/Unitik_Cob/blob/main/assets/HU-06.png)
