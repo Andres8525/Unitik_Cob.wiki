@@ -8,4 +8,5 @@
 
 *Reglas de Negocio:* El sistema NO debe ejecutar la reconexión automática en el router solo con la subida del comprobante; requiere aprobación explícita humana (Cajero/Admin) para prevenir fraudes.
 
-- Wireframe [HU007](#)
+### Wireframe
+![Wireframe HU007](https://github.com/Andres8525/Unitik_Cob/blob/main/assets/HU-07.png)
