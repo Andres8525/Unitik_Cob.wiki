@@ -8,4 +8,5 @@
 
 *Reglas de Negocio:* No se puede eliminar un plan de la base de datos si existen clientes activos asociados a este (solo se puede cambiar su estado a 'Inactivo').
 
-- Wireframe [HU003](#)
+### Wireframe
+![Wireframe HU003](https://github.com/Andres8525/Unitik_Cob/blob/main/assets/HU-03.png)
