@@ -10,4 +10,4 @@
 *Reglas de Negocio:* Para los clientes nuevos, las credenciales por defecto serán su número de identificación, pero el sistema debe obligar a cambiar la contraseña en el primer inicio de sesión.
 
 ### Wireframe
-![Wireframe HU001 - Autenticación Segura](../blob/main/assets/HU-01.png)
+![Wireframe HU001 - Autenticación Segura](../Unitik_Cob/assets/HU-01.png)
