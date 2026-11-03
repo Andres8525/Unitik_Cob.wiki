@@ -8,4 +8,5 @@
 
 *Reglas de Negocio:* El envío de notificaciones por WhatsApp o SMS depende de que el número telefónico del cliente esté validado en el sistema.
 
-- Wireframe [HU008](#)
+### Wireframe
+![Wireframe HU008](https://github.com/Andres8525/Unitik_Cob/blob/main/assets/HU-08.png)
