@@ -8,4 +8,5 @@
 
 *Reglas de Negocio:* El Cajero solo puede registrar ingresos en efectivo. No tiene permisos para anular facturas, modificar planes o aplicar descuentos.
 
-- Wireframe [HU011](#)
+### Wireframe
+![Wireframe HU011](https://github.com/Andres8525/Unitik_Cob/blob/main/assets/HU-11.png)
