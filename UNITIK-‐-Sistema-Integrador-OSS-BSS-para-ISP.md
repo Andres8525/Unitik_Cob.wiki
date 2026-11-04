@@ -47,7 +47,7 @@ En el anterior diagrama se valida:
 - **Módulo de Colas (Redis):** Gestiona los trabajos asíncronos y notificaciones masivas.
 
 # Vista Lógica
-[Diagrama de Clases](Enlace_a_tu_Diagrama_Clases)
+![Diagrama de Clases](https://github.com/Andres8525/Unitik_Cob/blob/main/assets/Diagrama_Clases.svg)
 Explicación de cada clase principal:
 - **ClienteModelo:** Representa al suscriptor del ISP, con sus datos de contacto y dirección.
 - **PlanInternet:** Contiene las características del servicio (Megas, precio mensual, tipo de conexión).
@@ -57,5 +57,5 @@ Explicación de cada clase principal:
 
 
 # Vista de Despliegue
-[Diagrama de Despliegue](Enlace_a_tu_Diagrama_Despliegue)
+![Diagrama de Despliegue](https://github.com/Andres8525/Unitik_Cob/blob/main/assets/Diagrama_despliegue.jpeg)
 Se agrega el diagrama de despliegue donde se evidencia que el sistema está contenerizado con Docker (Nginx, Node, Redis) y se especifica que la base principal de datos es **PostgreSQL**.
